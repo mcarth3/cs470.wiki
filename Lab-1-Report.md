@@ -1,0 +1,14 @@
+##Fields
+###Attractor Field
+The attractor field, or goal field, is set up to draw the sphero towards it from anywhere in the camera field. We set it up so that as the sphero gets very close, it exerts less pull on it so that it slows down and doesn't overshoot the center of the field as much as it otherwise would.
+###Repulsor Field
+The repulsor field will push the sphero away from itself when it gets close. Unlike the attractor field, it has a limited range, and will not push on the sphero unless it is within that range. The push also gets stronger the closer to the center of the field the sphero gets.
+###Windy Field
+The windy field is our creative field. It is set up to "blow" the sphero in a certain direction when it gets close. The windy field has a square range set up around itself as its area of impact, and it exerts a force of -80 in the Y direction on the sphero when it intrudes on this area from any direction. It is a version of what the slides call a uniform field.
+
+##Evaluation of other team
+
+##Time spent
+
+##Suggestions
+There were several aspects of this lab that could use some fine-tuning. First, a more in-depth understanding and explanation of the spheros and how to connect to them would be very beneficial. A mention of the need to have an accurate MAC address in place in the portion of the assignment details that talks about connecting to the robots (currently labeled "Running the robot control programs") would help a lot with this, because it was easy to think that the connection was based on proximity without that information being bundled there.
