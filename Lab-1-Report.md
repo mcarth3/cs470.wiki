@@ -21,6 +21,7 @@ Goal is used just like our attractive field which allows sphero to find the goal
 
 ##Time spent
 Chris - about 7 hours
+
 Jesse- About 6 hours
 
 ##Suggestions
@@ -30,7 +31,9 @@ There were several aspects of this lab that could use some fine-tuning. First, a
 https://www.youtube.com/watch?edit=vd&v=LIKvwPrB63Q
 
 a. We ran a lot of tests with sphero and our code. It is all laid out in the youtube video. Our obstacles proved to be very effective. We were pleased with the ultimate result.
+
 b. Our obstacle configuration worked very well compared to the other groups. We set up the same configurations and our obstacles proved to do very well.
+
 c. Haven't done yet
 
 ##Additional work
