@@ -1,23 +1,28 @@
 ##Fields
 ###Attractor Field
 The attractor field, or goal, draws the sphero agent from anywhere in the camera's field of view. It is programmed to attract the agent at a uniform speed until it gets very close, where the attraction drops off with the agent's proximity to the goal's center. This slowdown within a tight circumference helps the agent avoid overshooting the center of the field. We found that due to the orientation of the system, it was necessary to invert the X axis for forces to operate in the expected direction.
+
 ###Repulsor Field
 The repulsor field pushes the sphero away from its center when it gets close enough. Unlike the attractor field, it has a limited range, and will not push on the agent unless it is within that radius. The push also gets stronger the closer to the center of the field the sphero finds itself. As with the attractor field, the X units are inverted to go the proper direction.
+
 ###Windy Field
 The windy field is our creative field. It is set up to "blow" the sphero in a certain direction when it gets close. The windy field has a square range set up around itself as its area of impact, and it exerts a force, determined by the strength variable in the constructor, in the Y direction on the sphero when it intrudes on this area from any direction. It is a kind of uniform field. To be more versatile, this could be extended to also take an orientation variable, so that the wind direction can be changed easily.
 
 ##Evaluation of other team (Team Lambda)
-##Obstacle
+###Obstacle
 The obstacle field for Team Lambda is set up with obstacles in the route. The aim is for there to be certain obstacles for sphero to dodge as it is going to the goal. It is designed on an x and y coordinate system so sphero knows when it is approaching the obstacle and goes around it. 
 
-##Tangent
+###Tangent
 The tangent field is Team Lambda's custom field. The point of the tangent field is to cause the sphero to orbit the field indefinitely. If the sphero is placed in the center of the field it will immediately be kicked out and start to orbit the field. In the code they have sphero positioned on the outside of the field so that it will keep orbiting.
 
-##Magnet
+###Magnet
 Magnet is Team Lambda's field that is used to draw sphero closer to its center. It is used in the tangent field so that the sphero won't drift away from the field instead of orbiting the field.
 
-##Goal
+###Goal
 The goal is used just like our attractive field which allows sphero to find the goal. It is sphero's ultimate destination.
+
+###Code analysis
+Both of our teams created a base Field class for the other fields to inherit from. Both teams also had two methods in each of the fields, the initializer and a method to get the forces the field was exerting on the sphero. Though our styles were different, both teams took very similar approaches to coding their solutions.
 
 ##Time spent
 Chris - about 8 hours
