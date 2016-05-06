@@ -44,7 +44,7 @@ B. Our obstacle configuration worked very well compared to other groups. We set 
 C. We didn't have anyone run their code against our obstacle patterns, because as far as we can tell, they have all already done this.
 
 ##Creative Extension
-We applied potential fields to virtual spaces, eventually navigating a space probe through a virtual asteroid field, and benefitting our spher0 agent in the process.
+We applied potential fields to virtual spaces, eventually navigating a space probe through a virtual asteroid field, and benefitting our sphero agent in the process.
 http://bit.ly/NavigatingAsteroids
 
 I was so excited by the simplicity of potential fields navigating a simple agent in class that I implemented it quickly in 2D in Unity, an industry standard game engine. It was only a simple step from there to animate the system by moving the goal and fields in 2D. The moving goal would be more interesting if the agent’s speed weren’t graduated so that it never catches up. The moving obstacles are already very interesting since they can “surprise” the agent from behind and shove it out of the way.
