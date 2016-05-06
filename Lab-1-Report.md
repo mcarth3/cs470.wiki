@@ -39,9 +39,9 @@ https://www.youtube.com/watch?edit=vd&v=LIKvwPrB63Q
 
 A. We ran a lot of tests with sphero and our code, demonstrated in our youtube video. Our obstacles proved to be very effective and we were pleased with the ultimate result. There is room to consider different obstacle types, like tangential fields or bouncing away from the center more softly. Our current repulsors mimic a pinball bumper.
 
-B. Our obstacle configuration worked very well compared to other groups. We set up their configurations and our code proved to do very well with it.
+B. Our obstacle configuration worked very well compared to other groups. We set up their configurations and our code proved to do very well with it. Ours gets a little closer in on the obstacles than some, because of our field's strength formula and maximum radius, but it still performs.
 
-C. We didn't have anyone run their code against ours. Presumably hey've all already done this.
+C. We didn't have anyone run their code against our obstacle patterns, because as far as we can tell, they have all already done this.
 
 ##Creative Extension
 We used potential fields to navigate a space probe through a virtual asteroid field. 
